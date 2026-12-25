@@ -59,8 +59,7 @@
 
 	"wireplumber": {
 		"format": "🔊 {volume:>3}%",
-		"format-muted": " {volume:>3}%",
-		"max-volume": 100
+		"format-muted": " {volume:>3}%"
 	},
 
 	"cpu": {
